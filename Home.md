@@ -1,7 +1,7 @@
 Welcome to the POWER-BI-DASHBOARDS !
 
 
-## ### ## ## # 📊 Power BI Dynamic Dashboard – Online Course Analysis
+ 📊 Power BI Dynamic Dashboard – Online Course Analysis
 
 This Power BI dashboard provides insights into **Online Course Performance** for an EdTech company.
 
@@ -15,8 +15,8 @@ This Power BI dashboard provides insights into **Online Course Performance** for
 
 This Power BI dashboard provides insights into Online Course Performance for an EdTech company.  
 
-## 📌 Dashboard Preview  
-![Online Course Analysis Dashboard](images/dashboard.png)  
+# 📌 Dashboard Preview  
+(https://app.powerbi.com/links/d-zMSXsKYM?ctid=3779b6c7-8600-403b-9506-f053ac0f7224&pbi_source=linkShare&bookmarkGuid=cae918fa-683e-4e0e-a7d2-5d344e7cec65) 
 
 ## 🔥 Key Features  
 ✅ Dynamic Filters & Slicers – Interactive filters for real-time analysis  
